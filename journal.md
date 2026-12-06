@@ -5,7 +5,7 @@ description: "A Custom Flight Controller"
 created_at: "2026-12-06"
 ---
 
-## December 8th: Getting Started with the project!
+## December 6th: Getting Started with the project!
 
 First, i read through the guide https://fabricate.hackclub.com/docs/guides-flight-controller and took the overall idea from it!
 Then made a new repo for the project.
