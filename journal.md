@@ -19,3 +19,22 @@ Added custom parts in kicad, assigned each of the component's symbol, footprint 
 [https://lapse.hackclub.com/timelapse/T-beED0yLj9i](https://lapse.hackclub.com/timelapse/T-beED0yLj9i)
 
 **Total time: 5h**
+
+
+## December 8th: SFC- Schematics Part-1
+
+Completed the schematics of: USB-C, Battery Charger, 5v buck-boost, 3.3v buck !!
+
+<img width="767" height="365" alt="5v buck boost" src="https://github.com/user-attachments/assets/dda37ee7-8d65-42af-8a04-1e7b508e7210" />
+
+<img width="766" height="646" alt="Battery" src="https://github.com/user-attachments/assets/b9c0936a-66eb-43d7-bf1f-23f8a68d9b7e" />
+
+<img width="700" height="726" alt="USB " src="https://github.com/user-attachments/assets/29951ce3-68fd-47df-a452-1f13af81f2ca" />
+
+
+<img width="611" height="347" alt="3 3v buck" src="https://github.com/user-attachments/assets/4750ecdb-c108-43d2-807e-89d6fa014209" />
+
+
+https://lapse.hackclub.com/timelapse/qMWKpfW8axcn
+
+**Total time: 3h 30min**
