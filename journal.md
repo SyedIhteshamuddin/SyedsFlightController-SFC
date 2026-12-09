@@ -38,3 +38,19 @@ Completed the schematics of: USB-C, Battery Charger, 5v buck-boost, 3.3v buck !!
 https://lapse.hackclub.com/timelapse/qMWKpfW8axcn
 
 **Total time: 3h 30min**
+
+
+## December 9th: Schematics Part-2 & STM32CUBEMX Setup
+
+Completed the schematics of: IMU, Pressure Sensor, MicroSD Card !! (60% of the schematic is done!)
+Also, Setup of STM32CubeMX and selection of the correct chip is completed!
+Double checked whether the pins in schematic allign with the ones in STM32cubemx.
+
+<img width="1907" height="912" alt="Screenshot 2026-12-10 002309" src="https://github.com/user-attachments/assets/a26b267f-98b3-4ee5-a87d-89f0d51bfecb" />
+
+
+<img width="1261" height="860" alt="Screenshot 2026-12-10 002233" src="https://github.com/user-attachments/assets/3a9b5bf1-d45b-4044-9228-de695844b1c0" />
+
+https://lapse.hackclub.com/timelapse/GpZXDktvcqqj
+
+**Total time: 3h 5min**
