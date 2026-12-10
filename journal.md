@@ -20,6 +20,7 @@ Added custom parts in kicad, assigned each of the component's symbol, footprint 
 
 **Total time: 5h**
 
+---
 
 ## December 8th: SFC- Schematics Part-1
 
@@ -39,6 +40,7 @@ https://lapse.hackclub.com/timelapse/qMWKpfW8axcn
 
 **Total time: 3h 30min**
 
+---
 
 ## December 9th: Schematics Part-2 & STM32CUBEMX Setup
 
@@ -54,3 +56,23 @@ Double checked whether the pins in schematic allign with the ones in STM32cubemx
 https://lapse.hackclub.com/timelapse/GpZXDktvcqqj
 
 **Total time: 3h 5min**
+
+---
+
+## December 10th: Schematics Part-3 & STM32CUBEMX Pin assignment done!
+
+Completed the schematics of: STM32 (The microcontroller), Crystals, decoupling, buttons, Servos  !! (85% of the schematic is done!)
+Pin Assignment of the firmware chip in STM32CUBEMX software is almost completed.
+checked if pins match the ones in schematic (very imp task btw).
+
+<img width="1856" height="881" alt="Screenshot 2026-12-11 005049" src="https://github.com/user-attachments/assets/62a20569-5fb5-4765-9203-0303426ca858" />
+
+<img width="1629" height="813" alt="Screenshot 2026-12-11 004727" src="https://github.com/user-attachments/assets/aca662e9-18aa-432b-b859-52355e2f1be6" />
+
+<img width="1573" height="462" alt="Screenshot 2026-12-11 004748" src="https://github.com/user-attachments/assets/8269584f-d618-448c-9117-20934abd662f" />
+
+https://lapse.hackclub.com/timelapse/W43dIty5wlUo
+
+**Total time: 4h 50min**
+
+---
