@@ -103,6 +103,32 @@ https://lapse.hackclub.com/timelapse/TFJM4MHi_HOa
 
 ---
 
+## December 12th: Schematics Part-2 & STM32CUBEMX Setup
+
+
+Updated STM32CUBEMX Pin Assignments Label in order to match the schematics Labels.
+I have then assigned all the components footprints and all the resistors and capacitors with keeping its values in mind!
+then transferred all the components' data from schematics to pcb routing channel!
+Seperated each and every component in routing area in order to arrange them later properly
+To Avoid Clearance errors i changed the settings in kicad to avoid detecting harmless errors! and setted a safe and realistic range for clearance.
+I have completed the arrangement of Battery Charger, 5v buck boost and USB-C in pcb routing!
+
+
+
+https://github.com/user-attachments/assets/84564dfa-9747-41b9-aa3a-4b63e473bdb3
+<img width="1919" height="909" alt="PIN ASSIGNMENT " src="https://github.com/user-attachments/assets/3d206f67-7f8b-4c50-aa07-11e9d73ff849" />
+<img width="974" height="675" alt="Screenshot 2026-12-12 174007" src="https://github.com/user-attachments/assets/c6018ccb-24f7-4224-9f4f-0a86b36ce34d" />
+<img width="1384" height="818" alt="Screenshot 2026-12-12 194627" src="https://github.com/user-attachments/assets/160afb1b-3c6e-4ce0-8bb4-76f1a0b2e9f6" />
+<img width="893" height="517" alt="Screenshot 2026-12-12 194704" src="https://github.com/user-attachments/assets/7e7e22b1-f2d5-4419-917a-151209b7385c" />
+<img width="778" height="701" alt="Screenshot 2026-12-12 232109" src="https://github.com/user-attachments/assets/312836ae-f009-422a-9771-ad0ae3bd6317" />
+<img width="974" height="675" alt="Screenshot 2026-12-12 174007" src="https://github.com/user-attachments/assets/8330034b-c65c-4ad4-9fe1-3e6d6235b1c2" />
+<img width="1488" height="784" alt="Screenshot 2026-12-12 212729" src="https://github.com/user-attachments/assets/23d0be44-0119-4828-88ff-9b8a10e6a325" />
+
+https://lapse.hackclub.com/timelapse/vU1QH-PG5TTC
+
+**Total time: 7h 10min**
+
+---
 
 
 
