@@ -73,7 +73,7 @@ checked if pins match the ones in schematic (very imp task btw).
 
 https://lapse.hackclub.com/timelapse/W43dIty5wlUo
 
-**Total time: 4h 50min**
+**Total time: 5h**
 
 ---
 
@@ -99,7 +99,7 @@ ALSO COMPLETEDD THE SCHEMATIC 100%
 
 https://lapse.hackclub.com/timelapse/TFJM4MHi_HOa
 
-**Total time: 7h 20min**
+**Total time: 7h 25min**
 
 ---
 
@@ -126,11 +126,11 @@ https://github.com/user-attachments/assets/84564dfa-9747-41b9-aa3a-4b63e473bdb3
 
 https://lapse.hackclub.com/timelapse/vU1QH-PG5TTC
 
-**Total time: 7h 10min**
+**Total time: 7h 30min**
 
 ---
 
-## December 12th: Routing Part-2 (Arrangment)
+## December 13th: Routing Part-2 (Arrangment)
 
 I have completed many components overall and best arrangments to avoid as many ratlines as possible!
 
@@ -153,7 +153,7 @@ Screenshots (given below) explain everything lol. :)
 
 https://lapse.hackclub.com/timelapse/JZ77SsQoHZT9
 
-**Total time: 4h 10min**
+**Total time: 4h 30min**
 
 ---
 
