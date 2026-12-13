@@ -103,7 +103,7 @@ https://lapse.hackclub.com/timelapse/TFJM4MHi_HOa
 
 ---
 
-## December 12th: Schematics Part-2 & STM32CUBEMX Setup
+## December 12th: Schematics Part-5 & STM32CUBEMX Setup and Routing Part-1
 
 
 Updated STM32CUBEMX Pin Assignments Label in order to match the schematics Labels.
@@ -130,9 +130,32 @@ https://lapse.hackclub.com/timelapse/vU1QH-PG5TTC
 
 ---
 
+## December 12th: Routing Part-2 (Arrangment)
 
+I have completed many components overall and best arrangments to avoid as many ratlines as possible!
 
+Screenshots (given below) explain everything lol. :)
 
+<img width="1683" height="812" alt="Screenshot 2026-12-13 122929" src="https://github.com/user-attachments/assets/5d5d5137-fe28-42ce-b7e6-0297861a149a" />
+<img width="1594" height="830" alt="Screenshot 2026-12-13 123235" src="https://github.com/user-attachments/assets/af7e5f43-9a00-43a9-ad4d-2018607cc929" />
+<img width="1387" height="836" alt="Screenshot 2026-12-13 125545" src="https://github.com/user-attachments/assets/ce8e2e8b-79ea-46b8-970b-4840e8787539" />
+<img width="1441" height="869" alt="Screenshot 2026-12-13 131115" src="https://github.com/user-attachments/assets/37482bb5-0319-4a4e-8304-1934cd2aa0b3" />
+<img width="1469" height="864" alt="Screenshot 2026-12-13 163945" src="https://github.com/user-attachments/assets/9512b392-4651-4e71-a701-372a4dcc9f87" />
+<img width="1690" height="864" alt="Screenshot 2026-12-13 165407" src="https://github.com/user-attachments/assets/694d1710-a900-416d-b28c-a4fd0d88dc35" />
+<img width="1538" height="936" alt="Screenshot 2026-12-13 171920" src="https://github.com/user-attachments/assets/46d998bf-ad7a-4431-8b70-9b0674cbf9dd" />
+<img width="1486" height="815" alt="Screenshot 2026-12-13 173805" src="https://github.com/user-attachments/assets/5403be97-17a2-413e-ad78-044e75885796" />
+<img width="1600" height="883" alt="Screenshot 2026-12-13 174504" src="https://github.com/user-attachments/assets/29717fd0-9b5e-40f6-938d-59d65ba03de8" />
+<img width="1632" height="911" alt="Screenshot 2026-12-13 205223" src="https://github.com/user-attachments/assets/e0258b27-fe23-4fdc-b4fd-722b2e5c1c78" />
+<img width="1051" height="707" alt="Screenshot 2026-12-13 220321" src="https://github.com/user-attachments/assets/6c90451e-72fb-4e20-8027-9981e02225d0" />
+<img width="1288" height="868" alt="Screenshot 2026-12-13 221324" src="https://github.com/user-attachments/assets/b2aabbea-f94c-4ce0-89bf-1742b05564c8" />
+<img width="1514" height="932" alt="Screenshot 2026-12-13 222101" src="https://github.com/user-attachments/assets/417c588f-c03b-41df-84f7-fd18b65a358d" />
+<img width="1289" height="853" alt="Screenshot 2026-12-13 223347" src="https://github.com/user-attachments/assets/2b1a9821-2af8-464c-9cd2-eabca3080d1d" />
+
+https://lapse.hackclub.com/timelapse/JZ77SsQoHZT9
+
+**Total time: 4h 10min**
+
+---
 
 
 
