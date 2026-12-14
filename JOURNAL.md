@@ -157,10 +157,24 @@ https://lapse.hackclub.com/timelapse/JZ77SsQoHZT9
 
 ---
 
+## December 14th: Routing Part-2 (FINAL Arrangment + 80% ROUTING DONE)
 
+I had finally decided where to place my components now, then used edge.cuts for a cutout of my PCB!
+I then started routing the components, first routed powered pins then other pins which are joining to the microcontroller. I left the GND Pins because atlast i may create a ground plane and join all the GND pins (those GND pins are near to 100 btw) and it makes ultra easier to route and join the pins to its respective places!!
 
+<img width="1385" height="861" alt="Screenshot 2026-12-14 205408" src="https://github.com/user-attachments/assets/cdc324d1-671c-45a8-b2f4-b8d963a1715c" />
+<img width="1069" height="801" alt="Screenshot 2026-12-14 215405" src="https://github.com/user-attachments/assets/a390fce3-c498-44eb-b279-2d9abd96b4f3" />
+<img width="1764" height="926" alt="Screenshot 2026-12-14 220012" src="https://github.com/user-attachments/assets/8a0780ce-8d8a-4144-bea2-37b70aabea9d" />
+<img width="1579" height="844" alt="Screenshot 2026-12-14 233740" src="https://github.com/user-attachments/assets/a559ce28-4f91-4ece-9a2e-3971df6c3c02" />
+<img width="1589" height="1000" alt="ugly chip" src="https://github.com/user-attachments/assets/387f4a53-d71a-4aeb-a449-c499de4e2068" />
+<img width="1431" height="969" alt="Screenshot 2026-12-14 235650" src="https://github.com/user-attachments/assets/76bee39a-9074-4b0c-8cf6-5288d566c73a" />
+<img width="1260" height="830" alt="Screenshot 2026-12-14 235437" src="https://github.com/user-attachments/assets/e19bb1e5-b471-493f-a5ac-e6f3ada67c62" />
 
+https://lapse.hackclub.com/timelapse/op0xZBZK-tvG
 
+**Total time: 4h 30min**
+
+---
 
 
 
