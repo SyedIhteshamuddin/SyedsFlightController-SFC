@@ -176,8 +176,22 @@ https://lapse.hackclub.com/timelapse/op0xZBZK-tvG
 
 ---
 
+## December 15th: Routing Part-3 (ADDED GND PLANE + 95% ROUTING DONE)
 
+I Continued routing..... The biggest thing today i did was adding a GND Plane to the chip! I HAD FACED MANNNNNNNNYYYYYYY PROBLEMS :( it was irritating tbh. Then i took endless amount of time to takcle those problems and atlast im pretty excited to add VISUAL POLLUTION TO THE CHIP NEXT (i mean like adding texts like that..) 
 
+<img width="1684" height="1011" alt="Screenshot 2026-12-15 181658" src="https://github.com/user-attachments/assets/99cc6c6d-8077-44fc-a1b0-e75e986331f2" />
+<img width="1643" height="948" alt="Screenshot 2026-12-15 191118" src="https://github.com/user-attachments/assets/9a817ec3-0597-4887-9bd3-c533ee6ef43e" />
+<img width="1538" height="791" alt="Screenshot 2026-12-15 193216" src="https://github.com/user-attachments/assets/448211e8-e4c3-435b-98f1-b6a8bc7f54f9" />
+<img width="1909" height="988" alt="Screenshot 2026-12-15 220248" src="https://github.com/user-attachments/assets/afa6795d-c099-40e0-83a1-7cb0316d1dbe" />
+<img width="1855" height="1001" alt="Screenshot 2026-12-15 221048" src="https://github.com/user-attachments/assets/e0f1238a-5ebf-4ea1-af0e-6a289775d79e" />
+<img width="1762" height="852" alt="Screenshot 2026-12-15 221427" src="https://github.com/user-attachments/assets/07e59a29-aca6-4ccf-a24e-02cb49bc0b47" />
+
+https://lapse.hackclub.com/timelapse/WGtFB3uJ1i82
+
+**Total time: 3h 40min**
+
+---
 
 
 
