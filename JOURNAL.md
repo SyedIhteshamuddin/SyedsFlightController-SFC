@@ -1,8 +1,8 @@
 ---
-title: "  SyedsFlightController"
-author: "Syed Ihteshamuddin"
-description: "A Custom Flight Controller"
-created_at: "2026-12-06"
+Title: "  SyedsFlightController"
+Author: "Syed Ihteshamuddin"
+Description: "A Custom Flight Controller"
+Created-at: "2026-12-06"
 ---
 
 ## December 6th: Getting Started with the project!
@@ -193,8 +193,25 @@ https://lapse.hackclub.com/timelapse/WGtFB3uJ1i82
 
 ---
 
+## December 16th: Routing Part-4 (ADDING SILKSCREEN-85% DONE + 100% ROUTING DONE)
 
+AFTER TACKLING MANNNNY ERRORs, FINALLY MY CHIP HAS **0 DRC ERRORS** !!! ALSO LOOKED INTO SOME IMP ERRORs AND SOLVED THOSE.
+AND Also Today finallllllly i completed routing 100% !! :) 
+Now comes the fun part! adding TEXTs AND IMAGEs TO the chip to make it look cooooool!
+i have completed almost work of the silkscreen only adding my name on it remains ;)
 
+<img width="1575" height="973" alt="Screenshot 2026-12-16 183116" src="https://github.com/user-attachments/assets/a40a04ec-4fc2-4053-a017-d60aa57dd7ca" />
+<img width="1520" height="929" alt="Screenshot 2026-12-16 183236" src="https://github.com/user-attachments/assets/5cabbfff-50e2-4733-924e-1e7b0fccfdd5" />
+<img width="940" height="788" alt="Screenshot 2026-12-16 201332" src="https://github.com/user-attachments/assets/e0b27892-51c1-45e1-98a5-e6e6492001f1" />
+<img width="1291" height="747" alt="Screenshot 2026-12-16 204701" src="https://github.com/user-attachments/assets/cced787c-084d-45ac-8c1b-5a048354e875" />
+<img width="1189" height="845" alt="Screenshot 2026-12-16 222259" src="https://github.com/user-attachments/assets/4ef84331-7cf6-4afd-a9a3-22d781c84f16" />
+<img width="1533" height="974" alt="Screenshot 2026-12-16 222143" src="https://github.com/user-attachments/assets/09ab3046-e899-4d14-ada9-8ccc0fd43060" />
+
+https://lapse.hackclub.com/timelapse/8mpUV06plIHK
+
+**Total time: 4h**
+
+---
 
 
 
