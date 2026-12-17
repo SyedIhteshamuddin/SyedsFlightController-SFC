@@ -222,6 +222,7 @@ THEN later i got stuck in a problem again that is the Gerbers are not producing 
 <img width="1189" height="845" alt="Screenshot 2026-12-16 222259" src="https://github.com/user-attachments/assets/02a3651b-8c6c-4f2e-aafc-035b287644d3" />
 <img width="1631" height="861" alt="Screenshot 2026-12-17 171824" src="https://github.com/user-attachments/assets/3ddfab26-5cbf-47bc-ba7b-c9918b8e25eb" />
 <img width="1725" height="926" alt="Screenshot 2026-12-17 181237" src="https://github.com/user-attachments/assets/8cad5a9e-91cd-4fce-a083-76e738a2f5fb" />
+<img width="1916" height="1009" alt="Screenshot 2026-12-17 205738" src="https://github.com/user-attachments/assets/21b9ea3b-770c-4f4b-9a9e-9d8d0a9e19f0" />
 <img width="1617" height="550" alt="sfc banner" src="https://github.com/user-attachments/assets/c8c27173-0eee-4fcc-8067-bc62479ef895" />
 <img width="1316" height="896" alt="HB-SFC-FINAL" src="https://github.com/user-attachments/assets/e01595a9-85a3-4851-9208-2468720d8cca" />
 <img width="1837" height="886" alt="Screenshot 2026-12-17 210241" src="https://github.com/user-attachments/assets/45079ee6-7ced-469d-bc9a-51b390721d10" />
