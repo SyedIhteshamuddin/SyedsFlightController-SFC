@@ -235,6 +235,30 @@ https://lapse.hackclub.com/timelapse/3qL9aHu8_qeZ
 
 ---
 
+## December 19th: Manufacturing & firmware part-1
+
+I Had faced a unavoidable problem in pcb, the edge.cuts of the pcb was showing an extra part of the usb hanging out of the shape of the chip!!
+I would make the chip unmanufacturable if it isnt solved properly. I had edited the f.silkscreen of the USB to remove the extra part and then updated the gerbers.zip of the chip AND IT GOT RESOLVED!!
+
+Then, My pcb Part was 100% COMPLETED!!
+After that, by following guide i had to download the code from stm32cubemx's .ioc and transfer it to Vs code. 
+the setup was bit lenghty and difficult but it completed that too... 
+
+<img width="1891" height="1029" alt="Screenshot 2026-12-17 225010" src="https://github.com/user-attachments/assets/906b1eb4-5563-4f32-9ff1-6322e6127e6f" />
+<img width="1189" height="963" alt="Screenshot 2026-12-19 192435" src="https://github.com/user-attachments/assets/4ec2df9f-a0f7-414a-ac78-04048236d597" />
+<img width="1748" height="917" alt="Screenshot 2026-12-19 200828" src="https://github.com/user-attachments/assets/cb5a1886-5d8b-4734-8971-e65534e5c536" />
+<img width="1774" height="900" alt="Screenshot 2026-12-19 210111" src="https://github.com/user-attachments/assets/19b7f8af-155e-44a9-b93f-aaa101dedc19" />
+<img width="1617" height="953" alt="Screenshot 2026-12-19 225255" src="https://github.com/user-attachments/assets/f2da3bc5-c0fb-4aed-a2a8-9510537e001a" />
+<img width="1837" height="962" alt="Screenshot 2026-12-19 225817" src="https://github.com/user-attachments/assets/4abb873b-b1e6-4e55-b239-ecae50646745" />
+<img width="1906" height="1023" alt="Screenshot 2026-12-19 235314" src="https://github.com/user-attachments/assets/eab8b211-020e-4637-b3ce-62f11af7799b" />
+<img width="1916" height="1038" alt="Screenshot 2026-12-19 235736" src="https://github.com/user-attachments/assets/660d4197-fd97-4c83-8589-07a4eefa107b" />
+<img width="1382" height="945" alt="Screenshot 2026-12-20 000811" src="https://github.com/user-attachments/assets/201ab6d4-53d0-48da-8026-135a998f76ec" />
+
+https://lapse.hackclub.com/timelapse/ohsEG3xUt2zN
+
+**Total time: 3h 10min**
+
+---
 
 
 
