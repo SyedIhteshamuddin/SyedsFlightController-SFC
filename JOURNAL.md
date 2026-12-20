@@ -260,8 +260,23 @@ https://lapse.hackclub.com/timelapse/ohsEG3xUt2zN
 
 ---
 
+## December 20th: firmware part-2
 
+I AM NOOB IN SOFTWARE I HAVE ZERO BALL KNOWLEDGE IN SOFTWARE!
+Today, i added some files in vs code and learned what file does what and overview of how to program a stm32 by following a youtube tutorial.
+I Learned alot about software today about files, codes, setups & arrangements and so on.....
+I HAVE SOOOOOOOOOO MANY ERRORS IN MY CODE WHICH I NEED TO SOLVE IN NEXT SESSION (WITH THE HELP OF AI:( )
 
+<img width="1769" height="885" alt="Screenshot 2026-12-20 140528" src="https://github.com/user-attachments/assets/a97d4575-7c13-47a2-b8ff-04f0e6bc211c" />
+<img width="1827" height="991" alt="Screenshot 2026-12-20 155208" src="https://github.com/user-attachments/assets/fef6012e-49a3-4b1d-8495-9e409dbadddd" />
+<img width="1868" height="1000" alt="Screenshot 2026-12-20 211019" src="https://github.com/user-attachments/assets/441614c4-446d-4c35-8c9e-22dd3ed90f59" />
+<img width="1919" height="976" alt="Screenshot 2026-12-20 212031" src="https://github.com/user-attachments/assets/15068016-6974-44c5-afa4-5546710d629f" />
+
+https://lapse.hackclub.com/timelapse/gyvYfXRQjHOi
+
+**Total time: 3h**
+
+---
 
 
 
