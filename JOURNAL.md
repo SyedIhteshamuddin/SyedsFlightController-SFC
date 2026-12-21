@@ -278,11 +278,21 @@ https://lapse.hackclub.com/timelapse/gyvYfXRQjHOi
 
 ---
 
+## December 21th: SFC- Magazine! 
 
+It is my first time graphic designing and I tried to make it as coooool as possible! My project is a rocket flight controller so i made my magazine as space themed related as possible so, that the magazine and project are co-herent or to relate with each other!
 
+I really enjoyed making a zine for this project! :p
 
+<img width="1351" height="839" alt="Screenshot 2026-12-21 213407" src="https://github.com/user-attachments/assets/cb98342b-a101-4a6c-ad36-8e43f8a50f98" />
+<img width="1907" height="1000" alt="Screenshot 2026-12-21 234242" src="https://github.com/user-attachments/assets/0519d1a6-0d15-4414-a58e-ce537cdcbef0" />
+<img width="1266" height="900" alt="Screenshot 2026-12-22 000143" src="https://github.com/user-attachments/assets/3721ba09-2115-4813-8662-f67001b96a69" />
 
+https://lapse.hackclub.com/timelapse/ZR7K5M5Oh--i
 
+**Total time: 3h 20min**
+
+---
 
 
 
