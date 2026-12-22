@@ -294,5 +294,30 @@ https://lapse.hackclub.com/timelapse/ZR7K5M5Oh--i
 
 ---
 
+## December 22th: SFC- Documentation part-1
+
+i love to do everything professionally so..... my project is almost completed. BUT, THE MOST IMPORTANT PART OF THE PROJECT IS THE WAY OF PRESENTING IT!
+i took some professional photos of the project's schemetics, routing view and 3d viewer and seperated them professionally and documented them on github in cleannnn manner :)
+
+<img width="1762" height="983" alt="Screenshot 2026-12-22 193025" src="https://github.com/user-attachments/assets/b88a9400-79b3-42a8-83f9-5dd39586eb34" />
+<img width="1735" height="1006" alt="Screenshot 2026-12-22 212554" src="https://github.com/user-attachments/assets/80f085c3-d9e3-4cea-8ca6-29301c6e7a16" />
+<img width="1888" height="902" alt="Screenshot 2026-12-22 225038" src="https://github.com/user-attachments/assets/951843b8-21dc-4f5d-beb4-75560d80c139" />
+<img width="1839" height="898" alt="Screenshot 2026-12-22 234805" src="https://github.com/user-attachments/assets/d0d44e1e-038a-4b80-ad60-363dd258636f" />
+<img width="1917" height="908" alt="Screenshot 2026-12-23 001925" src="https://github.com/user-attachments/assets/733e03d5-79a4-4277-bc49-1cd87bb1279e" />
+<img width="1904" height="897" alt="Screenshot 2026-12-23 001942" src="https://github.com/user-attachments/assets/90e932b7-229a-4fa1-a672-d803034f3ee6" />
+
+https://lapse.hackclub.com/timelapse/QFQxIApF-GZY
+
+**Total time: 3h 15min**
+
+---
+
+
+
+
+
+
+
+
 
 
