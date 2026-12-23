@@ -67,13 +67,33 @@ I have spent over 70+ hours on this project. And I have learned alot while doing
 | Buzzer | SMD active buzzer | To find the rocket post-landing. |
 | UART header | 4-pin USART6 | Connects a GPS, serial debug. |
 | Decoupling | 100 nF, 1 µF and 10 µF capacitors | Stabilize the STM32 supply pins. |
-| Firmware | STM32CUBEMX | State machine IDLE, ARMED, BOOST, COAST, DESCENT, LANDED, with pyro safety rules, fin control and a built-in simulation mode. |
+| Firmware | STM32CUBEMX | State machine, and a built-in simulation mode |
+
+---
+
+## Project Gallery
+
+### SCHEMATIC
+
+<h2 align="center">FINAL SCHEMATIC VIEW</h3>
+<img width="1236" height="876" alt="SFC Schematic" src="https://github.com/user-attachments/assets/31a136d4-b7ff-4431-9270-306548ecbfe3" />
+
+<h2 align="center">STM32 SCHEMATIC VIEW</h3>
+<img width="1646" height="791" alt="STM32-Microcontroller Schematic" src="https://github.com/user-attachments/assets/59396f12-f334-4663-8c77-6583467dd27b" />
+
+Schematic was the most time-consuming part here, Assigning corrects LABELs to each respective components and match exactly with the labels of the microcontroller was challenging!
+I have 0 ERC errors and each and every pin matches exactly with its respective parts and pins on STM32CUBEMX software!
 
 
+---
 
+### PCB LAYOUT
 
+<h2 align="center">FINAL ROUTING VIEW</h3>
+<img width="1010" height="831" alt="SFC- Routing View" src="https://github.com/user-attachments/assets/9425e5a4-42e0-4d25-90a9-065ac580f66b" />
 
-
+<h2 align="center">PCB F.Cu VIEW</h3>
+<img width="1015" height="838" alt="SFC - F Cu View" src="https://github.com/user-attachments/assets/687e905d-7499-4fe0-9887-c56feb25a568" />
 
 
 
