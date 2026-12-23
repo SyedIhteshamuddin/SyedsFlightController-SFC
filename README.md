@@ -1,4 +1,4 @@
-# SyedsFlightController-SFC
+<p align="center"> # SyedsFlightController-SFC
 
 <p align="center">
   <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32">
@@ -6,4 +6,4 @@
 </p>
 
 
-<img width="757" height="877" alt="sfc magazine pic" src="https://github.com/user-attachments/assets/77e6b5f3-6997-460a-941a-65174fc6887b" />
+<img width="750" height="556" alt="sfc magazine pic (2)" src="https://github.com/user-attachments/assets/6a6f03c6-29e2-4e74-b9ac-0780150ddca2" />
