@@ -45,6 +45,58 @@ I have spent over 70+ hours on this project. And I have learned alot while doing
 
 ---
 
+
+## Bill of Materials (BOM)
+
+| Reference | Qty | Component / Value | Footprint |
+|:---|:---:|:---|:---|
+| BUZZER1 | 1 | SMD-9650-3327 | SMD L9.0 × W9.0 |
+| C1, C29, C30, C31 | 4 | 1µF | 0201 |
+| C2, C4, C6, C7, C8, C9, C11, C32, C42 | 9 | 10µF | 0402 |
+| C3 | 1 | 44µF | 0805 |
+| C5 | 1 | 47nF | 0201 |
+| C10, C16, C19, C20, C21, C22, C24, C25, C26, C27, C28, C37, C38, C40, C41 | 15 | 100nF | 0201 |
+| C12, C13, C14, C17, C18 | 5 | 22µF | 0805 |
+| C15, C23 | 2 | 2.2µF | 0201 |
+| C33, C34 | 2 | 20pF | 0201 |
+| C35, C36 | 2 | 6.8pF | 0201 |
+| C39 | 1 | 50µF | 0805 |
+| Card1 | 1 | TF-01A | TF-01A |
+| D1 | 1 | LED | 0402 |
+| J1, J6, J7 | 3 | 2-pin Screw Terminal | Xinya XY308, 2.54mm |
+| J2, J3 | 2 | 3-pin Header | 1×03, 2.54mm |
+| J4 | 1 | UART Header | 1×04, 2.54mm |
+| J5 | 1 | ARM Header | 1×02, 2.54mm |
+| L1 | 1 | 1µH | Murata DFE252012F |
+| L2 | 1 | 1.5µH | SMD L4.0 × W4.0 |
+| L3 | 1 | 5.6µH | SMD L3.0 × W3.0 |
+| L4 | 1 | FCM1608KF-601T03 | 0603 |
+| Q1, Q2, Q3 | 3 | AO3400A MOSFET | SOT-23 |
+| R1, R2 | 2 | 5.1kΩ | 0201 |
+| R3, R4, R5, R6, R7, R11, R12, R13, R22, R26, R29, R32 | 12 | 10kΩ | 0201 |
+| R8 | 1 | 383Ω | 0201 |
+| R9 | 1 | 5.23kΩ | 0201 |
+| R10 | 1 | 30.1kΩ | 0201 |
+| R14, R23, R28, R34 | 4 | 100kΩ | 0402 |
+| R15 | 1 | 22.1kΩ | 0201 |
+| R16, R17, R18, R19, R20, R21 | 6 | 10kΩ | 0201 |
+| R24, R30, R33 | 3 | 47kΩ | 0201 |
+| R25, R27, R31 | 3 | 100Ω | 0201 |
+| SW1, SW2 | 2 | TS-1088-AR02016 | SMD Tactile Switch |
+| U1 | 1 | BQ25883RGER | VFQFPN-24 |
+| U2 | 1 | TPS63070RNMR | VQFN-15 |
+| U3 | 1 | LMR51430XDDCR | SOT-23-6 |
+| U4 | 1 | BMP580 | LGA-10 |
+| U5 | 1 | ICM-45686 | LGA-14 |
+| U6 | 1 | STM32F722RETx | LQFP-64 |
+| U7 | 1 | ADXL375BCCZ | LGA-14 |
+| USB1 | 1 | TYPE-C 16PIN 2MD | USB-C SMD |
+| X1 | 1 | X322525MOB4SI | Crystal 3.2 × 2.5mm |
+| X2 | 1 | Q13FC1350000400 | FC-135R |
+
+
+---
+
 ## Features
 
 | Name | Main part | What it does |
