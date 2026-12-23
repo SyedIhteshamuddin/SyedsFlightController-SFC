@@ -41,7 +41,7 @@
 ## Overview 
 
 I have spent over 70+ hours on this project. And I have learned alot while doing this project!
- SFC is a custom STM32F722-based flight controller PCB for model rockets. It senses motion, altitude and high-g shocks, logs data to a microSD card, drives two fin/TVC servos and two parachute pyro channels (with a hardware arming jumper), and runs from a 2S LiPo that charges over USB-C.
+ SFC is a custom STM32F722-based flight controller PCB for model rockets. It senses motion, altitude and high-g shocks, logs data to a microSD card, drives two fin servos and two parachute pyro channels (with a hardware arming jumper), and runs from a LiPo that charges from USB-C.
 
 ---
 
@@ -71,9 +71,10 @@ I have spent over 70+ hours on this project. And I have learned alot while doing
 
 ---
 
-## Project Gallery
+# Project Gallery
 
-### SCHEMATIC
+## SCHEMATIC
+
 
 <h2 align="center">FINAL SCHEMATIC VIEW</h3>
 <img width="1236" height="876" alt="SFC Schematic" src="https://github.com/user-attachments/assets/31a136d4-b7ff-4431-9270-306548ecbfe3" />
@@ -87,7 +88,8 @@ I have 0 ERC errors and each and every pin matches exactly with its respective p
 
 ---
 
-### PCB LAYOUT
+## PCB LAYOUT
+
 
 <h2 align="center">FINAL ROUTING VIEW</h3>
 <img width="1010" height="831" alt="SFC- Routing View" src="https://github.com/user-attachments/assets/9425e5a4-42e0-4d25-90a9-065ac580f66b" />
@@ -95,8 +97,60 @@ I have 0 ERC errors and each and every pin matches exactly with its respective p
 <h2 align="center">PCB F.Cu VIEW</h3>
 <img width="1015" height="838" alt="SFC - F Cu View" src="https://github.com/user-attachments/assets/687e905d-7499-4fe0-9887-c56feb25a568" />
 
+<h2 align="center">PCB B.Cu VIEW</h3>
+<img width="1083" height="856" alt="SFC - B Cu View" src="https://github.com/user-attachments/assets/48089c5d-9c99-446c-90f3-5bd7d52f2b2a" />
+
+<h2 align="center">PCB Silkscreen VIEW</h3>
+<img width="1072" height="843" alt="SFC - Silkscreen View" src="https://github.com/user-attachments/assets/2dc68ea0-531d-4d0c-9fb8-d3bfe829f720" />
+
+I have manually routed the PCB. The PCB has 0 errors (DRC) except silkscreen warnings. THE CLERANCE WARNINGS WERE IRRITATING!!!!!!! after struggling alot later i solved it too :)
+This is the most complex pcb i have ever designed YET!
 
 
+---
+
+## FIRMWARE
+
+<h2 align="center">PIN ASSIGNMENT</h3>
+<img width="1919" height="909" alt="PIN ASSIGNMENT " src="https://github.com/user-attachments/assets/107884c8-36c6-4dc7-9321-ab580c6ec521" />
+
+<h2 align="center">VSCODE DASHBOARD</h3>
+<img width="1916" height="1038" alt="Screenshot 2026-12-19 235736" src="https://github.com/user-attachments/assets/b14f6adb-8b14-43cc-ad27-20b8d8080b5e" />
+
+<h2 align="center">FIRMWARE TUTORIAL</h3>
+<img width="1769" height="885" alt="Screenshot 2026-12-20 140528" src="https://github.com/user-attachments/assets/f8595862-88f4-4bad-8817-7db7d5e06df0" />
+
+IM NOOB WHEN IT COMES TO FIRMWARE, so i had to learn everything from scartch and understand what each and everything is meant for! i took assistance of AI to help me understand better!
+
+
+---
+
+# BEST PHOTO OF THE PROJECT! (hmm... very complex)
+
+<img width="1631" height="861" alt="Screenshot 2026-12-17 171824" src="https://github.com/user-attachments/assets/12c54cdd-3af8-453a-ad60-8ce9491f01e4" />
+
+
+> **Note:** Check journal.md for my project journaling! 
+
+---
+## AI Usage
+
+ I used AI for assistance in Firmware and component searching. Rest all work is done by me!
+
+---
+
+## Credits
+
+- **HackClub:** - for organizing the program
+- **@notaroomba:** - for guides and resources
+
+---
+
+## License
+
+OPEN SOURCE, enjoy :) 
+
+( I aint responsible if it turns out to be a ATOM bomb).
 
 
 
