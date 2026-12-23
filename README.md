@@ -106,6 +106,22 @@ I have 0 ERC errors and each and every pin matches exactly with its respective p
 I have manually routed the PCB. The PCB has 0 errors (DRC) except silkscreen warnings. THE CLERANCE WARNINGS WERE IRRITATING!!!!!!! after struggling alot later i solved it too :)
 This is the most complex pcb i have ever designed YET!
 
+---
+
+## 3D VIEW
+
+<h2 align="center">PCB ISOMETRIC VIEW</h3>
+<img width="1316" height="896" alt="SFC IsometricView" src="https://github.com/user-attachments/assets/b25c9e09-967d-49b5-bda6-8a6488005461" />
+
+<h2 align="center">PCB TOP VIEW</h3>
+<img width="1189" height="921" alt="SFC TopView" src="https://github.com/user-attachments/assets/f7cc2760-cda4-4410-b54f-aae6f013ca80" />
+
+<h2 align="center">PCB BACK VIEW</h3>
+<img width="1147" height="920" alt="SFC BackView" src="https://github.com/user-attachments/assets/53394f0a-515d-4f59-ab0d-ec99fef489db" />
+
+<h2 align="center">SFC MAGAZINE</h3>
+<img width="1587" height="2245" alt="SFC Magazine" src="https://github.com/user-attachments/assets/48376536-2129-417a-a592-3c9ce429401d" />
+
 
 ---
 
@@ -150,7 +166,7 @@ IM NOOB WHEN IT COMES TO FIRMWARE, so i had to learn everything from scartch and
 
 OPEN SOURCE, enjoy :) 
 
-( I aint responsible if it turns out to be a ATOM bomb).
+( I aint responsible if it turns out to be a ATOM bomb 💀).
 
 
 
