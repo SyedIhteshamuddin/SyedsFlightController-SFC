@@ -1,4 +1,4 @@
-# SyedsFlightController-SFC <p align="center">  
+<h1 align="center">SyedsFlightController-SFC</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32">
