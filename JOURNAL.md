@@ -312,6 +312,29 @@ https://lapse.hackclub.com/timelapse/QFQxIApF-GZY
 
 ---
 
+## December 23th: SFC- Documentation part-2 & Project 100% DONE!!!
+
+finally this project comes to an end! Honestly, I REALLY ENJOYED MAKING THIS PROJECT, IT INCRESED MY BALL KNOWLEDGE IN ELECTRONICS and a confidence to work on even more complex projects!
+in this session i have completed the arrangments of firmware, production files on github and completed writing the Readme.md of this project!
+
+<img width="1897" height="904" alt="Screenshot 2026-12-23 113001" src="https://github.com/user-attachments/assets/5cd37239-5951-4cf0-bcb4-f6deae4a042a" />
+<img width="1910" height="904" alt="Screenshot 2026-12-23 120753" src="https://github.com/user-attachments/assets/08602ab2-fce2-4e70-8bef-10f2f371abc2" />
+<img width="1901" height="911" alt="Screenshot 2026-12-23 123139" src="https://github.com/user-attachments/assets/d9ccbfa5-2e4b-4c33-8630-5edfdaf775b7" />
+<img width="1909" height="909" alt="Screenshot 2026-12-23 130359" src="https://github.com/user-attachments/assets/e11e38b5-f1a2-4204-a053-bd95ca86530b" />
+<img width="1917" height="894" alt="Screenshot 2026-12-23 185225" src="https://github.com/user-attachments/assets/fc93317a-476f-4900-9871-6b880ea85859" />
+<img width="1472" height="926" alt="Screenshot 2026-12-23 205529" src="https://github.com/user-attachments/assets/16b02732-68a5-448a-aaeb-3f789d0ad427" />
+
+https://lapse.hackclub.com/timelapse/tEsQxKrhBUJW
+
+**Total time: 4h**
+
+---
+
+
+
+
+# YO! IF UR READING THIS.. HI!
+
 
 
 
